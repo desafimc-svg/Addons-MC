@@ -50,7 +50,7 @@ class MainActivity : Activity() {
 
         search = EditText(this).apply {
             hint = "Buscar addons"
-            singleLine = true
+            setSingleLine(true)
             textSize = 15f
             setTextColor(ink)
             setHintTextColor(muted)
